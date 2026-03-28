@@ -28,8 +28,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build for production
-        run: mkdocs build -s
+      - name: Build English (primary)
+        run: mkdocs build -f mkdocs.yml --strict
+
+      - name: Build Spanish
+        run: mkdocs build -f mkdocs.es.yml
 
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
