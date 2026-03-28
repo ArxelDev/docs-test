@@ -1,0 +1,8 @@
+INHERIT: mkdocs.yml
+
+site_name: Polytoria Scripting Documentation (Español)
+site_url: https://docs.polytoria.com/es/
+docs_dir: docs-es
+site_dir: site/es
+theme:
+  language: es
